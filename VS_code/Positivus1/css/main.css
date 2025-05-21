@@ -1,0 +1,16 @@
+/** @type {import{'tailwindcss'}.Config}*/
+@import "tailwindcss";
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        colors:{
+            'primary': "#B9FF66",
+            'secondary': "#191A23"
+            'tetiary': "#F3F3F3"
+        }
+    }
+
+}

@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Positivus - Reimagined</title>
+<style>
+  /* Reset and base */
+  *, *::before, *::after {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  html, body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: #fff;
+    color: #191a23;
+    width: 100vw;
+    overflow-x: hidden;
+  }
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  /* Navigation */
+  header {
+    background: #fff;
+    border-bottom: 2px solid #b9ff66;
+    padding: 1rem 4vw;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo {
+    flex: 1 0 auto;
+  }
+  .logo img {
+    height: 50px;
+  }
+  .nav-links {
+    flex: 3 1 auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2.5rem;
+  }
+  .nav-links ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    font-weight: 600;
+    user-select: none;
+  }
+  .nav-links ul li {
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  .nav-links ul li:hover {
+    color: #4dad40;
+  }
+  button.quote-btn {
+    background-color: transparent;
+    border: 2px solid #191a23;
+    padding: 0.7rem 1.8rem;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #191a23;
+  }
+  button.quote-btn:hover {
+    background-color: #4dad40;
+    border-color: #4dad40;
+    color: #fff;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    flex: 0 0 auto;
+    width: 28px;
+  }
+  .hamburger div {
+    width: 100%;
+    height: 4px;
+    background: #191a23;
+    border-radius: 3px;
+    transition: all 0.4s ease;
+  }
+  .hamburger.active div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .hamburger.active div:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active div:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+
+  /* Responsive Nav */
+  @media (max-width: 980px) {
+    .nav-links {
+      position: fixed;
+      top: 70px;
+      right: 0;
+      background: #f3f3f3;
+      flex-direction: column;
+      width: 80%;
+      max-width: 320px;
+      height: calc(100% - 70px);
+      gap: 2rem;
+      padding: 2rem 3rem;
+      transform: translateX(100%);
+      transition: transform 0.4s ease;
+      box-shadow: -3px 0 12px rgb(0 0 0 / 0.25);
+      border-radius: 0 0 0 40px;
+      font-weight: 600;
+    }
+    .nav-links.open {
+      transform: translateX(0);
+    }
+    .nav-links ul {
+      flex-direction: column;
+      gap: 1.5rem;
+      font-size: 1.125rem;
+    }
+    button.quote-btn {
+      width: 100%;
+      padding: 1rem 0;
+      font-size: 1.125rem;
+      text-align: center;
+      border-radius: 18px;
+    }
+    .hamburger {
+      display: flex;
+    }
+  }
+
+  /* Hero Section */
+  main {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 4vw;
+  }
+  .hero {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 6rem;
+  }
+  .hero-text {
+    flex: 1;
+  }
+  .hero-text h1 {
+    font-size: 3.8rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #191a23;
+  }
+  .hero-text p {
+    margin-top: 1.75rem;
+    font-size: 1.125rem;
+    max-width: 540px;
+    color: #333;
+  }
+  .hero-text button {
+    margin-top: 2.5rem;
+    padding: 1.2rem 2.5rem;
+    border-radius: 16px;
+    background-color: #191a23;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.125rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .hero-text button:hover {
+    background-color: #4dad40;
+  }
+  .hero-image {
+    flex: 1;
+    position: relative;
+  }
+  /* Show desktop image by default */
+  .hero-image .desktop-img {
+    display: block;
+  }
+  .hero-image .mobile-img {
+    display: none;
+  }
+
+  /* Brand slider container */
+  .brand-slider {
+    position: relative;
+    margin-bottom: 6rem;
+    overflow: hidden;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    height: 65px;
+  }
+  .brand-track {
+    display: flex;
+    animation: slidePause 25s linear infinite;
+    align-items: center;
+    height: 100%;
+  }
+  .brand-track:hover {
+    animation-play-state: paused;
+  }
+  .brand-track img {
+    margin-right: 3.5rem;
+    height: 50px;
+    user-select: none;
+  }
+  /* Duplicate logos for infinite effect */
+  .brand-track > .dup-logo {
+    opacity: 0.7;
+  }
+
+  @keyframes slidePause {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Services intro */
+  .services-intro {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  .services-intro h2 {
+    background-color: #4dad40;
+    color: #fff;
+    display: inline-block;
+    padding: 0.5rem 1.75rem;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.75rem;
+  }
+  .services-intro p {
+    margin-top: 1rem;
+    font-size: 1.125rem;
+    color: #555;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Service cards grid */
+  .service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 1.75rem;
+    margin-bottom: 5rem;
+  }
+  .service-card {
+    background: #f6f9f5;
+    padding: 2rem;
+    border-radius: 30px;
+    box-shadow: 6px 6px 6px #dadfdb,-6px -6px 6px #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 8px 8px 10px #b9ff66;
+  }
+  .service-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: #b9ff66;
+    color: #191a23;
+    display: inline-block;
+    padding: 0.15rem 1rem;
+    border-radius: 10px;
+  }
+  .service-card p {
+    margin-top: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: #4dad40;
+    text-decoration: underline;
+  }
+  .service-card img {
+    width: 130px;
+    margin-top: 1.75rem;
+    align-self: flex-end;
+  }
+
+  /* Call to action block */
+  .cta-section {
+    background-color: #e6f1d2;
+    border-radius: 35px;
+    padding: 3rem 3rem 3rem 4rem;
+    margin-bottom: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .cta-text {
+    max-width: 50%;
+  }
+  .cta-text h3 {
+    font-size: 1.9rem;
+    font-weight: 700;
+  }
+  .cta-text p {
+    margin-top: 1.2rem;
+    font-size: 1.125rem;
+    color: #3b4a27;
+  }
+  .cta-text button {
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
+    background-color: #191a23;
+    color: #fff;
+    border-radius: 18px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .cta-text button:hover {
+    background-color: #4dad40;
+  }
+  .cta-image img {
+    width: 250px;
+    filter: drop-shadow(0 8px 8px rgba(80, 120, 30, 0.5));
+  }
+
+  /* Case studies intro */
+  .case-intro {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+  .case-badge {
+    background-color: #4dad40;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    height: 50px;
+    display: flex;
+    align-items: center;
+  }
+  .case-text {
+    max-width: 600px;
+    font-weight: 600;
+    align-self: center;
+    font-size: 1.125rem;
+    color: #333;
+  }
+
+  /* Case studies cards */
+  .case-cards {
+    background: #191a23;
+    border-radius: 30px;
+    padding: 3rem 3rem;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 6rem;
+    color: #f0f0f0;
+  }
+  .case-card {
+    background: #2a2b30;
+    flex: 1 1 280px;
+    border-radius: 25px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .case-card p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .case-card a {
+    color: #b9ff66;
+    font-weight: 600;
+    margin-top: 1.25rem;
+    text-decoration: none;
+    font-size: 1rem;
+  }
+  .case-card a:hover {
+    text-decoration: underline;
+  }
+  .case-card div {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .case-card div img {
+    width: 20px;
+    filter: invert(85%) sepia(20%) saturate(368%) hue-rotate(70deg);
+  }
+
+  /* Working process */
+  .process-intro {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  .process-badge {
+    background-color: #4dad40;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    height: 50px;
+    display: flex;
+    align-items: center;
+  }
+  .process-text {
+    max-width: 600px;
+    font-weight: 600;
+    align-self: center;
+    font-size: 1.125rem;
+    color: #333;
+  }
+
+  /* Accordion */
+  .accordion-container {
+    max-width: 760px;
+    margin: 0 auto 4rem;
+  }
+  .accordion-item {
+    background: #f3f3f3;
+    border-radius: 25px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    box-shadow: 4px 4px 10px #d9f3b2, -5px -5px 10px #ffffff;
+    border: 1px solid #a7d462;
+  }
+  .accordion-header {
+    padding: 1.5rem 2rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+  }
+  .accordion-header div {
+    flex: 1;
+  }
+  .accordion-header div.number {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #4dad40;
+    flex: 0 0 40px;
+  }
+  .accordion-header div.title {
+    flex: 5;
+  }
+  .accordion-header div.icon {
+    flex: 0 0 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+  }
+  .accordion-header div.icon svg {
+    fill: #4dad40;
+    transition: transform 0.3s ease;
+  }
+  .accordion-header.active div.icon svg {
+    transform: rotate(45deg);
+  }
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 2rem;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.5;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+  .accordion-content.open {
+    padding: 1rem 2rem 1.5rem 2rem;
+    max-height: 300px;
+  }
+
+  /* Team section */
+  .team-section {
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    padding: 0 4vw;
+  }
+  .team-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .team-header h2 {
+    background: #4dad40;
+    color: white;
+    padding: 0.35rem 1.3rem;
+    border-radius: 25px;
+    display: inline-block;
+  }
+  .team-header p {
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #555;
+  }
+  .team-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 1.5rem;
+  }
+  .team-card {
+    background: #f5f7f3;
+    border-radius: 30px;
+    box-shadow: 6px 6px 12px #cad2c6, -6px -6px 12px #ffffff;
+    padding: 1.5rem 1.75rem;
+    position: relative;
+  }
+  .team-card .social-icon {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 22px;
+  }
+  .team-photo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .team-photo img {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border: 2px solid #4dad40;
+  }
+  .team-info span {
+    display: block;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+  .team-info p {
+    font-size: 0.9rem;
+    color: #444;
+  }
+  .team-bio {
+    font-size: 0.85rem;
+    color: #5a5a5a;
+    margin-top: 0.75rem;
+  }
+  .load-team-btn {
+    margin: 2rem auto 6rem auto;
+    display: block;
+    background-color: #191a23;
+    color: white;
+    padding: 1.25rem 3rem;
+    border: none;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .load-team-btn:hover {
+    background-color: #4dad40;
+  }
+
+  /* Testimonials */
+  .testimonials-section {
+    background: #191a23;
+    border-radius: 30px;
+    max-width: 900px;
+    margin:  0 auto 4rem;
+    padding: 3rem 3rem 4rem 3rem;
+    color: white;
+    position: relative;
+  }
+  .testimonial-slide {
+    display: none;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .testimonial-slide.active {
+    display: block;
+    animation: fadeIn 1.2s ease forwards;
+  }
+  .testimonial-text {
+    background: #4dad40;
+    border-radius: 30px;
+    padding: 2rem;
+    color: #191a23;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    margin-bottom: 2rem;
+    position: relative;
+  }
+  .testimonial-text::after {
+    content: "";
+    width: 40px; height: 40px;
+    position: absolute;
+    bottom: -20px; left: 30px;
+    background: #4dad40;
+    clip-path: polygon(0 0, 0% 100%, 100% 100%);
+  }
+  .testimonial-author {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #b9ff66;
+    margin-bottom: 1px;
+  }
+  .testimonial-sub {
+    font-size: 0.9rem;
+    color: #ccc;
+  }
+  .testimonials-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+  .testimonials-controls button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    filter: brightness(0.7);
+    transition: filter 0.3s ease;
+  }
+  .testimonials-controls button.active,
+  .testimonials-controls button:hover {
+    filter: brightness(1);
+  }
+  .testimonials-controls img {
+    width: 24px;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+
+  /* Contact section */
+  .contact-section-outer {
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    padding: 0 4vw;
+  }
+  .contact-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .contact-header h2 {
+    background-color: #4dad40;
+    color: white;
+    display: inline-block;
+    padding: 0.35rem 1.3rem;
+    border-radius: 25px;
+  }
+  .contact-header p {
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #333;
+  }
+  .contact-form-container {
+    background: #f3f3f3;
+    border-radius: 30px;
+    max-width: 100%;
+    display: flex;
+    padding: 2rem 3rem;
+    gap: 2rem;
+    box-shadow: 6px 6px 12px #d9f3b2, -6px -6px 12px #ffffff;
+  }
+
+  @media (max-width: 900px) {
+    .contact-form-container {
+      flex-direction: column;
+      padding: 1.5rem 1rem;
+    }
+  }
+  form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+  label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #191a23;
+    display: block;
+  }
+  input[type=text],
+  textarea {
+    padding: 1rem 1.5rem;
+    border-radius: 14px;
+    font-size: 1rem;
+    border: 1px solid #aaa;
+    resize: vertical;
+    width: 100%;
+    color: #191a23;
+    font-family: inherit;
+  }
+  textarea {
+    min-height: 150px;
+  }
+  .radio-group {
+    display: flex;
+    gap: 2rem;
+    font-weight: 600;
+  }
+  .radio-group label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+  }
+  button[type=submit] {
+    width: 50%;
+    padding: 1rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    background-color: #191a23;
+    border: none;
+    border-radius: 18px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button[type=submit]:hover {
+    background-color: #4dad40;
+  }
+  .form-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .form-image img {
+    max-width: 320px;
+    border-radius: 15px;
+  }
+
+  /* Footer */
+  footer {
+    background: #191a23;
+    color: #eee;
+  }
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 4vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3rem;
+  }
+  .footer-col {
+    flex: 1 1 220px;
+    min-width: 200px;
+  }
+  .footer-logo img {
+    height: 48px;
+    margin-bottom: 1rem;
+  }
+  .footer-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .footer-links a {
+    color: #eee;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  .footer-links a:hover {
+    color: #4dad40;
+  }
+  .social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .social-icons img {
+    width: 26px;
+    filter: brightness(0.9);
+    cursor: pointer;
+    transition: filter 0.3s ease;
+  }
+  .social-icons img:hover {
+    filter: brightness(1);
+  }
+  .footer-contact p {
+    margin: 0.2rem 0;
+    font-size: 0.9rem;
+  }
+  .footer-newsletter {
+    margin-top: 1rem;
+  }
+  .footer-newsletter input[type=text] {
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: none;
+    width: 70%;
+    max-width: 280px;
+    margin-right: 0.75rem;
+    font-size: 1rem;
+  }
+  .footer-newsletter button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4dad40;
+    border: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  .footer-newsletter button:hover {
+    background-color: #3b7d27;
+  }
+  .footer-bottom {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    text-align: center;
+    color: #999;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 700px) {
+    .hero {
+      flex-direction: column;
+    }
+    .hero-text h1 {
+      font-size: 2.6rem;
+    }
+    .hero-text p {
+      max-width: 100%;
+    }
+    .hero-image .desktop-img {
+      display: none;
+    }
+    .hero-image .mobile-img {
+      display: block;
+      max-width: 280px;
+      margin: 2rem auto 0 auto;
+    }
+    .services-intro h2 {
+      font-size: 1.5rem;
+    }
+    .cta-section {
+      flex-direction: column;
+      text-align: center;
+      padding: 2rem;
+    }
+    .cta-text {
+      max-width: 100%;
+    }
+    .cta-image img {
+      width: 220px;
+      margin: 2rem auto 0 auto;
+    }
+    .case-intro,
+    .process-intro {
+      flex-direction: column;
+      text-align: center;
+      gap: 1rem;
+    }
+    .case-text,
+    .process-text {
+      max-width: 100%;
+    }
+    .case-cards {
+      flex-direction: column;
+      padding: 0;
+    }
+    .case-card {
+      margin-bottom: 1.5rem;
+      width: 100%;
+    }
+    .team-cards {
+      grid-template-columns: 1fr 1fr;
+    }
+    .load-team-btn {
+      width: 100%;
+    }
+    .contact-form-container {
+      flex-direction: column;
+    }
+    button[type=submit] {
+      width: 100%;
+    }
+  }
+  @media (max-width: 400px) {
+    .team-cards {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <img src="./assets/logo.svg" alt="Positivus Logo" />
+    </div>
+    <div class="nav-links" id="navLinks">
+      <ul>
+        <li tabindex="0">About Us</li>
+        <li tabindex="0">Services</li>
+        <li tabindex="0">Use Cases</li>
+        <li tabindex="0">Pricing</li>
+        <li tabindex="0">Blog</li>
+      </ul>
+      <button class="quote-btn">Request a Quote</button>
+    </div>
+    <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" aria-label="Hero Section">
+    <div class="hero-text">
+      <h1>Charting Success in the Digital Realm</h1>
+      <p>
+        Our digital marketing agency empowers businesses to thrive online through services like SEO, PPC, social media marketing, and content creation.
+      </p>
+      <button>Schedule a Consultation</button>
+    </div>
+    <div class="hero-image">
+      <img src="./assets/hero-img.svg" alt="Digital Marketing Illustration" class="desktop-img" />
+      <img src="./assets/hero-img.svg" alt="Digital Marketing Illustration Mobile" class="mobile-img" />
+    </div>
+  </section>
+
+  <section class="brand-slider" aria-label="Client brands slider">
+    <div class="brand-track" aria-live="polite" aria-atomic="true" aria-relevant="additions">
+      <img src="./assets/amazon.svg" alt="Amazon logo" />
+      <img src="./assets/dribble.svg" alt="Dribble logo" />
+      <img src="./assets/hubspot.svg" alt="HubSpot logo" />
+      <img src="./assets/notion.svg" alt="Notion logo" />
+      <img src="./assets/netflix.svg" alt="Netflix logo" />
+      <img src="./assets/zoom.svg" alt="Zoom logo" />
+      <img src="./assets/amazon.svg" alt="Amazon logo" class="dup-logo" />
+      <img src="./assets/dribble.svg" alt="Dribble logo" class="dup-logo" />
+      <img src="./assets/hubspot.svg" alt="HubSpot logo" class="dup-logo" />
+      <img src="./assets/notion.svg" alt="Notion logo" class="dup-logo" />
+      <img src="./assets/netflix.svg" alt="Netflix logo" class="dup-logo" />
+      <img src="./assets/zoom.svg" alt="Zoom logo" class="dup-logo" />
+    </div>
+  </section>
+
+  <section class="services-intro" aria-label="Services introduction">
+    <h2>Our Services</h2>
+    <p>
+      We provide a variety of services to help businesses succeed online, including:
+    </p>
+  </section>
+
+  <section class="service-cards" aria-label="Services offered">
+    <div class="service-card" tabindex="0">
+      <h3>Search Engine Optimization</h3>
+      <p>Learn more</p>
+      <img src="./assets/Illustration.svg" alt="SEO Illustration" />
+    </div>
+    <div class="service-card" tabindex="0">
+      <h3>Pay-Per-Click Advertising</h3>
+      <p>Learn more</p>
+      <img src="./assets/Illustration(4).svg" alt="PPC Illustration" />
+    </div>
+    <div class="service-card" tabindex="0">
+      <h3>Social Media Marketing</h3>
+      <p>Learn more</p>
+      <img src="./assets/Illustration.png" alt="Social media Illustration" />
+    </div>
+    <div class="service-card" tabindex="0">
+      <h3>Email Marketing</h3>
+      <p>Learn more</p>
+      <img src="./assets/tokyo-sending-messages-from-one-place-to-another 1.svg" alt="Email Marketing Illustration" />
+    </div>
+    <div class="service-card" tabindex="0">
+      <h3>Content Creation</h3>
+      <p>Learn more</p>
+      <img src="./assets/Illustration (2).svg" alt="Content Creation Illustration" />
+    </div>
+    <div class="service-card" tabindex="0">
+      <h3>Analytics and Tracking</h3>
+      <p>Learn more</p>
+      <img src="./assets/Illustration (3).svg" alt="Analytics Illustration" />
+    </div>
+  </section>
+
+  <section class="cta-section" aria-label="Call to Action">
+    <div class="cta-text">
+      <h3>Let's Make Things Happen</h3>
+      <p>Contact us today to learn how our digital marketing services can help your business grow.</p>
+      <button>Get Your Free Proposal</button>
+    </div>
+    <div class="cta-image">
+      <img src="./assets/Frame 19.svg" alt="Consultation illustration" />
+    </div>
+  </section>
+
+  <section class="case-intro" aria-label="Case Studies introduction">
+    <div class="case-badge">Case Studies</div>
+    <div class="case-text">
+      Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies
+    </div>
+  </section>
+
+  <section class="case-cards" aria-label="Case studies">
+    <article class="case-card" tabindex="0">
+      <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+      <a href="#">Learn more</a>
+      <div>
+        <img src="./assets/Icon.svg" alt="" />
+      </div>
+    </article>
+    <article class="case-card" tabindex="0">
+      <p>For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.</p>
+      <a href="#">Learn more</a>
+      <div>
+        <img src="./assets/Icon.svg" alt="" />
+      </div>
+    </article>
+    <article class="case-card" tabindex="0">
+      <p>For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.</p>
+      <a href="#">Learn more</a>
+      <div>
+        <img src="./assets/Icon.svg" alt="" />
+      </div>
+    </article>
+  </section>
+
+  <section class="process-intro" aria-label="Working process introduction">
+    <div class="process-badge">Our Working Process</div>
+    <div class="process-text">
+      Step-by-Step Guide to Achieving Your Business Goals
+    </div>
+  </section>
+
+  <section class="accordion-container" id="accordionContainer" aria-label="Working process details">
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">01</div>
+        <div class="title">Consultation</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20" ><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">02</div>
+        <div class="title">Research and Strategy Development</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20"><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">03</div>
+        <div class="title">Implementation</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20"><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">04</div>
+        <div class="title">Monitoring and Optimization</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20"><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">05</div>
+        <div class="title">Reporting and Communication</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20"><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" tabindex="0">
+        <div class="number">06</div>
+        <div class="title">Continual Improvement</div>
+        <div class="icon" aria-hidden="true">
+          <svg height="20" width="20" viewBox="0 0 20 20"><path d="M10 5 L15 10 L10 15" stroke="#4dad40" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="accordion-content">
+        <p>
+          During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-section" aria-label="Meet the team">
+    <div class="team-header">
+      <h2>Team</h2>
+      <p>Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+    </div>
+    <div class="team-cards">
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture.svg" alt="John Smith" />
+          <div class="team-info">
+            <span>John Smith</span>
+            <p>CEO and Founder</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy.
+        </p>
+      </article>
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture (1).svg" alt="Jane Doe" />
+          <div class="team-info">
+            <span>Jane Doe</span>
+            <p>Director of Operations</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          7+ years of experience in project management and team leadership. Strong organizational and communication skills.
+        </p>
+      </article>
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture (2).svg" alt="Michael Brown" />
+          <div class="team-info">
+            <span>Michael Brown</span>
+            <p>Senior SEO Specialist</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization.
+        </p>
+      </article>
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture (3).svg" alt="Emily Johnson" />
+          <div class="team-info">
+            <span>Emily Johnson</span>
+            <p>PPC Manager</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis.
+        </p>
+      </article>
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture (4).svg" alt="Brian Williams" />
+          <div class="team-info">
+            <span>Brian Williams</span>
+            <p>Social Media Specialist</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement.
+        </p>
+      </article>
+      <article class="team-card" tabindex="0">
+        <img src="./assets/Social icon.svg" alt="Social icon" class="social-icon" />
+        <div class="team-photo">
+          <img src="./assets/Picture (5).svg" alt="Sarah Kim" />
+          <div class="team-info">
+            <span>Sarah Kim</span>
+            <p>Content Creator</p>
+          </div>
+        </div>
+        <p class="team-bio">
+          2+ years of experience in writing and editing skilled in creating compelling, SEO-optimized content for various industries.
+        </p>
+      </article>
+    </div>
+    <button class="load-team-btn" id="loadTeamBtn" aria-label="See all team">See all team</button>
+  </section>
+
+
+  <section class="testimonials-section" aria-label="Testimonial slider">
+    <div id="slidesContainer">
+      <section class="testimonial-slide active" role="group" aria-roledescription="slide" aria-label="Testimonial from John Smith">
+        <div class="testimonial-text">
+          "We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence."
+        </div>
+        <div class="testimonial-author">
+          <strong>John Smith</strong><br />
+          <span>Marketing Director at XYZ Corp</span>
+        </div>
+      </section>
+      <section class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial from Sarah Kim">
+        <div class="testimonial-text">
+          "Partnering with Positivus has been a game-changer for our digital marketing strategy. Within months, we noticed a major boost in engagement across our social platforms and a steady rise in conversions. Their team is innovative, attentive, and always one step ahead of industry trends."
+        </div>
+        <div class="testimonial-author">
+          <strong>Sarah Kim</strong><br />
+          <span>Marketing Director at XYZ Corp</span>
+        </div>
+      </section>
+      <section class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial from Jane Doe">
+        <div class="testimonial-text">
+          "Positivus took the time to understand our brand and deliver campaigns that truly reflect our voice. Thanks to their creative and data-driven approach, we've built stronger customer relationships and improved our ROI significantly. We couldn't be happier with the results."
+        </div>
+        <div class="testimonial-author">
+          <strong>Jane Doe</strong><br />
+          <span>Marketing Director at XYZ Corp</span>
+        </div>
+      </section>
+      <section class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial from Lee Hyung">
+        <div class="testimonial-text">
+          "From the initial consultation to campaign execution, Positivus impressed us with their professionalism and passion. Their attention to detail and ability to deliver measurable outcomes have made them an essential part of our growth journey. Highly recommended!"
+        </div>
+        <div class="testimonial-author">
+          <strong>Lee Hyung</strong><br />
+          <span>Marketing Director at XYZ Corp</span>
+        </div>
+      </section>
+      <section class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="Testimonial from Joe Lannister">
+        <div class="testimonial-text">
+          "Working with Positivus has been a smooth and rewarding experience. Their responsiveness and strategic insights have helped us identify key growth areas and scale our online reach. We’re thrilled with the progress and confident in the long-term value they bring."
+        </div>
+        <div class="testimonial-author">
+          <strong>Joe Lannister</strong><br />
+          <span>Marketing Director at XYZ Corp</span>
+        </div>
+      </section>
+    </div>
+    <div class="testimonials-controls" role="group" aria-label="Testimonial navigation">
+      <button id="prevSlideBtn" aria-label="Previous testimonial">
+        <img src="./assets/Arrow left.svg" alt="" />
+      </button>
+      <button class="dot active" aria-label="Select testimonial 1" data-slide="1"></button>
+      <button class="dot" aria-label="Select testimonial 2" data-slide="2"></button>
+      <button class="dot" aria-label="Select testimonial 3" data-slide="3"></button>
+      <button class="dot" aria-label="Select testimonial 4" data-slide="4"></button>
+      <button class="dot" aria-label="Select testimonial 5" data-slide="5"></button>
+      <button id="nextSlideBtn" aria-label="Next testimonial">
+        <img src="./assets/Arrow right.svg" alt="" />
+      </button>
+    </div>
+  </section>
+
+  <section class="contact-section-outer" aria-label="Contact us">
+    <div class="contact-header">
+      <h2>Contact Us</h2>
+      <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+    </div>
+    <div class="contact-form-container">
+      <form id="contactForm" aria-label="Contact form" novalidate>
+        <div class="radio-group" role="radiogroup" aria-labelledby="contactReasonLabel">
+          <label><input type="radio" name="contactReason" value="sayHi" /> Say Hi</label>
+          <label><input type="radio" name="contactReason" value="getAQuote" /> Get a Quote</label>
+        </div>
+
+        <label for="nameInput">Name</label>
+        <input type="text" id="nameInput" name="name" placeholder="Name" />
+
+        <label for="emailInput">Email <sup>*</sup></label>
+        <input type="email" id="emailInput" name="email" placeholder="Email" required />
+
+        <label for="messageInput">Message <sup>*</sup></label>
+        <textarea id="messageInput" name="message" placeholder="Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="form-image">
+        <img src="./assets/form-img.svg" alt="Contact form illustration" />
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-col footer-logo">
+      <img src="./assets/Logo-2.svg" alt="Positivus logo" />
+      <ul class="footer-links" role="list">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Use Cases</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+      <div class="social-icons">
+        <a href="#" aria-label="Linkedin"><img src="./assets/linkedin.svg" alt="Linkedin icon" /></a>
+        <a href="#" aria-label="Facebook"><img src="./assets/facebook.svg" alt="Facebook icon" /></a>
+        <a href="#" aria-label="Twitter"><img src="./assets/twitter.svg" alt="Twitter icon" /></a>
+      </div>
+    </div>
+    <div class="footer-col footer-contact">
+      <p>Contact us:</p>
+      <p>Email: info@positivus.com</p>
+      <p>Phone: 555-567-8901</p>
+      <p>Address: 1234 Main St<br/>Moonstone City, Stardust State 12345</p>
+      <div class="footer-newsletter">
+        <input type="text" placeholder="Email" aria-label="Email for newsletter subscription"/>
+        <button>Subscribe to news</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2023 Positivus. All Rights Reserved. <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+
+<script>
+  // Hamburger toggle
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('open');
+  });
+  hamburger.addEventListener('keypress', e => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      hamburger.click();
+    }
+  });
+
+  // Accordion functionality
+  const accordionContainer = document.getElementById('accordionContainer');
+  accordionContainer.addEventListener('click', e => {
+    if (e.target.closest('.accordion-header')) {
+      const header = e.target.closest('.accordion-header');
+      const item = header.parentElement;
+      const content = item.querySelector('.accordion-content');
+      const isOpen = content.classList.contains('open');
+
+      // Close all others
+      document.querySelectorAll('.accordion-content.open').forEach(c => {
+        if (c !== content) {
+          c.classList.remove('open');
+          c.parentElement.querySelector('.accordion-header').classList.remove('active');
+        }
+      });
+
+      if (!isOpen) {
+        content.classList.add('open');
+        item.querySelector('.accordion-header').classList.add('active');
+      } else {
+        content.classList.remove('open');
+        item.querySelector('.accordion-header').classList.remove('active');
+      }
+    }
+  });
+
+  // Enable keyboard to toggle accordion
+  accordionContainer.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('keypress', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        header.click();
+      }
+    });
+  });
+
+  // Testimonials slider
+  const slides = document.querySelectorAll('.testimonial-slide');
+  const dots = document.querySelectorAll('.testimonials-controls .dot');
+  const prevBtn = document.getElementById('prevSlideBtn');
+  const nextBtn = document.getElementById('nextSlideBtn');
+  let currentSlide = 0;
+
+  function showTestimonial(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);
+      dots[i].classList.toggle('active', i === index);
+    });
+    currentSlide = index;
+  }
+
+  prevBtn.addEventListener('click', () => {
+    let newIndex = (currentSlide - 1 + slides.length) % slides.length;
+    showTestimonial(newIndex);
+  });
+
+  nextBtn.addEventListener('click', () => {
+    let newIndex = (currentSlide + 1) % slides.length;
+    showTestimonial(newIndex);
+  });
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      showTestimonial(i);
+    });
+  });
+
+  // Initial display
+  showTestimonial(0);
+
+  // Form (example validation)
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const email = form.email.value.trim();
+    const message = form.message.value.trim();
+    if (!email) {
+      alert('Please enter your email.');
+      form.email.focus();
+      return;
+    }
+    if (!message) {
+      alert('Please enter a message.');
+      form.message.focus();
+      return;
+    }
+    alert('Message Sent! Thank you for contacting us.');
+    form.reset();
+  });
+</script>
+</body>
+</html>
+</content>
+</create_file>

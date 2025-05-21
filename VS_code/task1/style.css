@@ -1,0 +1,4504 @@
+:root {
+    --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+      "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+      "Source Han Sans CN", sans-serif;
+  }
+  
+  .main-container {
+    overflow: hidden;
+  }
+  
+  .main-container,
+  .main-container * {
+    box-sizing: border-box;
+  }
+  
+  input,
+  select,
+  textarea,
+  button {
+    outline: 0;
+  }
+  
+  .main-container {
+    position: relative;
+    width: 1440px;
+    height: 8356px;
+    margin: 0 auto;
+    background: #ffffff;
+  }
+  .landing-page {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 70px;
+    position: relative;
+    width: 1440px;
+    margin: 60px 0 0 0;
+    z-index: 30;
+  }
+  .navigation-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1440px;
+    padding: 0 100px 0 100px;
+    z-index: 31;
+    overflow: hidden;
+  }
+  .frame {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 219.537px;
+    padding: 10px 0 10px 0;
+    z-index: 32;
+    overflow: hidden;
+  }
+  .logo {
+    flex-shrink: 0;
+    position: relative;
+    width: 219.537px;
+    height: 36px;
+    z-index: 33;
+  }
+  .icon {
+    position: absolute;
+    width: 16.4%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/0VRffNFNu4.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 34;
+    overflow: hidden;
+  }
+  .positivus {
+    position: absolute;
+    width: 77.72%;
+    height: 79.33%;
+    top: 8.33%;
+    left: 22.28%;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/wj5M9TqU6W.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 35;
+  }
+  .frame-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 811px;
+    z-index: 36;
+  }
+  .about-us {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 37;
+  }
+  .services {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 38;
+  }
+  .use-cases {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 39;
+  }
+  .pricing {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 40;
+  }
+  .blog {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 41;
+  }
+  .button {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 231px;
+    padding: 20px 35px 20px 35px;
+    border: 1px solid #191a23;
+    z-index: 42;
+    border-radius: 14px;
+  }
+  .button:hover {
+    background-color: #B9FF66; 
+}
+
+  .request-a-quote {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 161px;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 43;
+  }
+  .header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto 40px auto;
+    padding: 0 100px;
+    z-index: 44;
+    overflow: hidden;
+  }
+  
+
+  .frame-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 35px;
+    position: relative;
+    width: 531px;
+    z-index: 45;
+  }
+  .navigating-digital-landscape {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 531px;
+    height: 231px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    z-index: 46;
+  }
+  .digital-marketing-agency {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 498px;
+    height: 112px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    z-index: 47;
+  }
+  .button-3 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 264px;
+    padding: 20px 35px 20px 35px;
+    background: #191a23;
+    z-index: 48;
+    border-radius: 14px;
+  }
+  .button-3:hover {
+    background-color: #B9FF66; 
+}
+  .button-3:hover .book-a-consultation {
+    color: black; 
+}
+
+  
+  .book-a-consultation {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 194px;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 49;
+  }
+  
+  .hero-illustration {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+
+  .flex-column-ef {
+    position: absolute;
+    width: 100%;
+    height: 89.9%;
+    top: 0;
+    left: 0%;
+    z-index: 59;
+  }
+  .group {
+    position: absolute;
+    width: 74.35%;
+    height: 83.15%;
+    top: 0;
+    left: 25.65%;
+    z-index: 59;
+  }
+  .group-4 {
+    position: absolute;
+    width: 42.91%;
+    height: 82.16%;
+    top: 0;
+    left: 57.09%;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/TfD5xgYwhT.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 62;
+  }
+  .group-5 {
+    position: absolute;
+    width: 76.28%;
+    height: 95.48%;
+    top: 4.52%;
+    left: 0;
+    z-index: 60;
+  }
+  .group-6 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/KONBZL7evi.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 61;
+  }
+  
+  .frame-c {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    top: 427px;
+    left: 292.999px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/AZhSL9XkVj.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 51;
+    overflow: hidden;
+  }
+  
+  .logotypes {
+    display: flex;
+    overflow: hidden;
+    width: 1440px;
+    padding: 0 100px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.logotypes img {
+    width: 100px; 
+    margin: 0 20px;
+    animation: slide 8s infinite linear;
+}
+
+
+  
+  .heading-subheading {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin-top: 0;
+    padding-top: 0;
+  }
+  .heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 178px;
+    z-index: 1;
+  }
+  .label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 178px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 2;
+    border-radius: 7px;
+  }
+  .services-13 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 3;
+  }
+  .digital-marketing-agency-14 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 580px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 4;
+  }
+  .services-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 80px 0 0 0;
+    z-index: 70;
+  }
+  .cards-section {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    padding: 0 100px 0 100px;
+    z-index: 71;
+  }
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 72;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 221px;
+    z-index: 73;
+  }
+  .heading-15 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 221px;
+    z-index: 74;
+  }
+  .label-16 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 221px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 75;
+    border-radius: 7px;
+  }
+  .search-engine {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 76;
+  }
+  .label-17 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 197px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 77;
+    border-radius: 7px;
+  }
+  .optimization {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 78;
+  }
+  .link {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 79;
+  }
+  .icon-18 {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/ZEQdY11wEC.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 80;
+  }
+  .learn-more {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 81;
+  }
+  .illustration-19 {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 170px;
+    z-index: 82;
+  }
+  .tokyo-magnifier-web-search {
+    position: relative;
+    width: 210px;
+    height: 166.047px;
+    margin: 2px 0 0 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/YmER1MbxGJ.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 83;
+  }
+  .card-1a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #b9ff66;
+    border: 1px solid #191a23;
+    z-index: 84;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link-1b {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 209px;
+    z-index: 85;
+  }
+  .heading-1c {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 209px;
+    z-index: 86;
+  }
+  .label-1d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 209px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 87;
+    border-radius: 7px;
+  }
+  .pay-per-click {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 88;
+  }
+  .label-1e {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 178px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 89;
+    border-radius: 7px;
+  }
+  .advertising {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 90;
+  }
+  .link-1f {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 91;
+  }
+  .icon-20 {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/q0csrJr4jS.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 92;
+  }
+  .learn-more-21 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 93;
+  }
+  .illustration-22 {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 147.624px;
+    z-index: 94;
+  }
+  .tokyo-selecting-value {
+    position: absolute;
+    width: 210px;
+    height: 147.624px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/wr7PVHCske.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 95;
+  }
+  .cards-section-23 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    padding: 0 100px 0 100px;
+    z-index: 96;
+  }
+  .card-24 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #191a23;
+    border: 1px solid #191a23;
+    z-index: 97;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link-25 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 197px;
+    z-index: 98;
+  }
+  .heading-26 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 197px;
+    z-index: 99;
+  }
+  .label-27 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 197px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 100;
+    border-radius: 7px;
+  }
+  .label-social-media {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 101;
+  }
+  .label-28 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 161px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 102;
+    border-radius: 7px;
+  }
+  .label-marketing {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 103;
+  }
+  .link-29 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 104;
+  }
+  .icon-2a {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/WRZrruqpC3.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 105;
+  }
+  .label-learn-more {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 106;
+  }
+  .illustration-2b {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 210px;
+    z-index: 107;
+  }
+  .tokyo-browser-window {
+    position: relative;
+    width: 208.846px;
+    height: 210px;
+    margin: 0 0 0 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/KqC2woKrwN.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 108;
+  }
+  .card-2c {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 109;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link-2d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 164px;
+    z-index: 110;
+  }
+  .heading-2e {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 161px;
+    z-index: 111;
+  }
+  .label-2f {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 90px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 112;
+    border-radius: 7px;
+  }
+  .label-email {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 113;
+  }
+  .label-30 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 161px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 114;
+    border-radius: 7px;
+  }
+  .label-marketing-31 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 115;
+  }
+  .link-32 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 116;
+  }
+  .icon-33 {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/TDnq97pxXk.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 117;
+  }
+  .label-learn-more-34 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 118;
+  }
+  .tokyo-sending-messages {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 192.68px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/Bwwsv0m23j.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 119;
+  }
+  .cards-section-35 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    padding: 0 100px 0 100px;
+    z-index: 120;
+  }
+  .card-36 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #b9ff66;
+    border: 1px solid #191a23;
+    z-index: 121;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link-37 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 164px;
+    z-index: 122;
+  }
+  .heading-38 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 137px;
+    z-index: 123;
+  }
+  .label-39 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 133px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 124;
+    border-radius: 7px;
+  }
+  .label-content {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 125;
+  }
+  .label-3a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 137px;
+    padding: 0 7px 0 7px;
+    background: #ffffff;
+    z-index: 126;
+    border-radius: 7px;
+  }
+  .label-creation {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 127;
+  }
+  .link-3b {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 128;
+  }
+  .icon-3c {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/RKAxfi68Zq.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 129;
+  }
+  .label-learn-more-3d {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 130;
+  }
+  .illustration-3e {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 195.915px;
+    z-index: 131;
+  }
+  .tokyo-many-browser-windows {
+    position: absolute;
+    width: 210px;
+    height: 195.915px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/hAST4SwCkL.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 132;
+  }
+  .card-3f {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 600px;
+    padding: 50px 50px 50px 50px;
+    background: #191a23;
+    border: 1px solid #191a23;
+    z-index: 133;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .heading-link-40 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 93px;
+    position: relative;
+    width: 213px;
+    z-index: 134;
+  }
+  .heading-41 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 213px;
+    z-index: 135;
+  }
+  .label-42 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 213px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 136;
+    border-radius: 7px;
+  }
+  .label-analytics {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 137;
+  }
+  .label-43 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 138px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 138;
+    border-radius: 7px;
+  }
+  .label-tracking {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 139;
+  }
+  .link-44 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 164px;
+    z-index: 140;
+  }
+  .icon-45 {
+    flex-shrink: 0;
+    position: relative;
+    width: 41px;
+    height: 41px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/yGJpoMaeQB.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 141;
+  }
+  .label-learn-more-46 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 142;
+  }
+  .illustration-47 {
+    flex-shrink: 0;
+    position: relative;
+    width: 210px;
+    height: 170px;
+    z-index: 143;
+  }
+  .tokyo-volumetric-analytics {
+    position: absolute;
+    width: 210px;
+    height: 170px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/FKYgfE4MkE.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 144;
+  }
+  .cta {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: -715px;
+    position: relative;
+    width: 1440px;
+    margin: 100px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 146;
+  }
+  .card-48 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 275px;
+    position: relative;
+    width: 1240px;
+    height: 347px;
+    padding: 0 60px 0 60px;
+    background: #f3f3f3;
+    z-index: 147;
+    border-radius: 45px;
+  }
+  .text-button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 26px;
+    position: relative;
+    width: 500px;
+    z-index: 148;
+  }
+  .make-things-happen {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 500px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 149;
+  }
+  .contact-us {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 500px;
+    height: 69px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 150;
+  }
+  .button-49 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 288px;
+    padding: 20px 35px 20px 35px;
+    background: #191a23;
+    z-index: 151;
+    border-radius: 14px;
+  }
+  .get-free-proposal {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 218px;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 152;
+  }
+  .frame-4a {
+    flex-shrink: 0;
+    position: relative;
+    width: 494px;
+    height: 394px;
+    z-index: 153;
+  }
+  .illustration-4b {
+    position: relative;
+    width: 359px;
+    height: 394.269px;
+    margin: 0 0 0 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/BP0uTHT6eg.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 154;
+  }
+  .heading-subheading-4c {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 140px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 5;
+  }
+  .heading-4d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 265px;
+    z-index: 6;
+  }
+  .label-4e {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 265px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 7;
+    border-radius: 7px;
+  }
+  .label-case-studies {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 8;
+  }
+  .explore-case-studies {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 580px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 9;
+  }
+  .case-studies-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 10px;
+    position: relative;
+    width: 1434px;
+    margin: 80px 0 0 3px;
+    padding: 0 100px 0 100px;
+    z-index: 155;
+  }
+  .case-studies {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 64px;
+    position: relative;
+    width: 1234px;
+    padding: 70px 60px 70px 60px;
+    background: #191a23;
+    z-index: 156;
+    border-radius: 45px;
+  }
+  .case-study {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 286px;
+    z-index: 157;
+  }
+  .case-study-local-restaurant {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 286px;
+    height: 115px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 158;
+  }
+  .link-4f {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 140.321px;
+    z-index: 159;
+  }
+  .label-learn-more-50 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 160;
+  }
+  .icon-51 {
+    flex-shrink: 0;
+    position: relative;
+    width: 17.321px;
+    height: 10px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/5Lu4njjRB4.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 161;
+  }
+  .line {
+    flex-shrink: 0;
+    position: relative;
+    width: 1px;
+    height: 186px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/zSsABgkRar.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 162;
+  }
+  .case-study-52 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 286px;
+    z-index: 163;
+  }
+  .case-study-b2b-software {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 286px;
+    height: 115px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 164;
+  }
+  .link-53 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 140.321px;
+    z-index: 165;
+  }
+  .label-learn-more-54 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 166;
+  }
+  .icon-55 {
+    flex-shrink: 0;
+    position: relative;
+    width: 17.321px;
+    height: 10px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/5dPbdmnM99.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 167;
+  }
+  .line-56 {
+    flex-shrink: 0;
+    position: relative;
+    width: 1px;
+    height: 186px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/wiGJXTxgVR.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 168;
+  }
+  .case-study-57 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 286px;
+    z-index: 169;
+  }
+  .social-media-campaign {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 286px;
+    height: 138px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 170;
+  }
+  .link-58 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 15px;
+    position: relative;
+    width: 140.321px;
+    z-index: 171;
+  }
+  .learn-more-59 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 172;
+  }
+  .icon-5a {
+    flex-shrink: 0;
+    position: relative;
+    width: 17.321px;
+    height: 10px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/q2pV2doL7Q.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 173;
+  }
+  .heading-subheading-5b {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 140px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 10;
+  }
+  .heading-5c {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 412px;
+    z-index: 11;
+  }
+  .label-5d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 412px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 12;
+    border-radius: 7px;
+  }
+  .working-process {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 13;
+  }
+  .business-goals-guide {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 292px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 14;
+  }
+  .process-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 30px;
+    position: relative;
+    width: 1434px;
+    margin: 80px 0 0 3px;
+    padding: 0 100px 0 100px;
+    z-index: 174;
+  }
+  .card-5e {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 30px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #b9ff66;
+    border: 1px solid #191a23;
+    z-index: 175;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 176;
+    overflow: hidden;
+  }
+  .label-5f {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 702px;
+    z-index: 177;
+  }
+  .step-01 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 178;
+  }
+  .consultation {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 179;
+  }
+  .plus-icon {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/rTW592jhCh.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 180;
+  }
+  .line-60 {
+    flex-shrink: 0;
+    position: relative;
+    width: 1114px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/UfY84AQiYL.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 181;
+  }
+  .consultation-description {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 1114px;
+    height: 60px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 182;
+  }
+  .card-61 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 183;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-62 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 184;
+    overflow: hidden;
+  }
+  .label-63 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 712px;
+    z-index: 185;
+  }
+  .step-02 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 186;
+  }
+  .research-strategy {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 187;
+  }
+  .plus-icon-64 {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/savhD7nbWb.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 188;
+  }
+  .card-65 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 189;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-66 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 190;
+    overflow: hidden;
+  }
+  .label-67 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 713px;
+    z-index: 191;
+  }
+  .step-03 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 192;
+  }
+  .implementation {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 193;
+  }
+  .plus-icon-68 {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/9jTWfgoySi.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 194;
+  }
+  .card-69 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 195;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-6a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 196;
+    overflow: hidden;
+  }
+  .label-6b {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 714px;
+    z-index: 197;
+  }
+  .step-04 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 198;
+  }
+  .monitoring-optimization {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 199;
+  }
+  .plus-icon-6c {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/pbGehXiLYM.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 200;
+  }
+  .card-6d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 201;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-6e {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 202;
+    overflow: hidden;
+  }
+  .label-6f {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 712px;
+    z-index: 203;
+  }
+  .step-05 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 204;
+  }
+  .reporting-communication {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 205;
+  }
+  .plus-icon-70 {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/wzs5YcjdHH.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 206;
+  }
+  .card-71 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1234px;
+    padding: 41px 60px 41px 60px;
+    background: #f3f3f3;
+    border: 1px solid #191a23;
+    z-index: 207;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-72 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1117px;
+    z-index: 208;
+    overflow: hidden;
+  }
+  .label-73 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 713px;
+    z-index: 209;
+  }
+  .step-06 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 77px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 60px;
+    font-weight: 500;
+    line-height: 76.56px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 210;
+  }
+  .continual-improvement {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 612px;
+    height: 38px;
+    color: #191a23;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 211;
+  }
+  .plus-icon-74 {
+    flex-shrink: 0;
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/AsXbfgoFKz.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 212;
+  }
+  .team-heading-subheading {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 140px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 15;
+  }
+  .team-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 115px;
+    z-index: 16;
+  }
+  .label-75 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 115px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 17;
+    border-radius: 7px;
+  }
+  .team {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 18;
+  }
+  .team-description {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 473px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 19;
+  }
+  .group-of-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1441px;
+    margin: 80px 0 0 0;
+    z-index: 213;
+  }
+  .row {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 1441px;
+    padding: 0 100px 0 100px;
+    z-index: 214;
+  }
+  .card-76 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    height: 331px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 215;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-77 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 216;
+  }
+  .person {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 217;
+  }
+  .picture-name {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 218;
+  }
+  .picture {
+    flex-shrink: 0;
+    position: relative;
+    width: 105.648px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/ibv40OYVoo.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 219;
+  }
+  .name {
+    flex-shrink: 0;
+    position: relative;
+    width: 148px;
+    height: 49px;
+    font-size: 0px;
+    z-index: 220;
+  }
+  .john-smith {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 221;
+  }
+  .ceo-founder {
+    display: block;
+    position: relative;
+    height: 23px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 222;
+  }
+  .social-icon {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/C34PofMPcX.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 223;
+  }
+  .line-78 {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/C7m5zEp6dW.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 224;
+  }
+  .john-smith-description {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 69px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 225;
+  }
+  .card-79 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 226;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-7a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 227;
+  }
+  .person-7b {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 228;
+  }
+  .picture-name-7c {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 229;
+  }
+  .picture-7d {
+    flex-shrink: 0;
+    position: relative;
+    width: 102.823px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/LADrMXdUnb.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 230;
+  }
+  .name-7e {
+    flex-shrink: 0;
+    position: relative;
+    width: 194.176px;
+    height: 49.177px;
+    font-size: 0px;
+    z-index: 231;
+  }
+  .jane-doe {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 232;
+  }
+  .director-operations {
+    display: block;
+    position: relative;
+    height: 23px;
+    margin: 0.18px 0 0 0.18px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 233;
+  }
+  .social-icon-7f {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/UUCDOmXd7C.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 234;
+  }
+  .line-80 {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/Au9RiXV6xg.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 235;
+  }
+  .experience {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 92px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 236;
+  }
+  .card-81 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 237;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-82 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 238;
+  }
+  .person-83 {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 239;
+  }
+  .picture-name-84 {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 240;
+  }
+  .picture-85 {
+    flex-shrink: 0;
+    position: relative;
+    width: 102.823px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/peDGE9zXe7.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 241;
+  }
+  .name-86 {
+    flex-shrink: 0;
+    position: relative;
+    width: 183px;
+    height: 49px;
+    font-size: 0px;
+    z-index: 242;
+  }
+  .michael-brown {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 243;
+  }
+  .senior-seo-specialist {
+    display: block;
+    position: relative;
+    height: 23px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 244;
+  }
+  .social-icon-87 {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/nKnipFssDv.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 245;
+  }
+  .line-88 {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/ypOcJbfbFh.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 246;
+  }
+  .experience-89 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 92px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 247;
+  }
+  .row-8a {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 1441px;
+    padding: 0 100px 0 100px;
+    z-index: 248;
+  }
+  .card-8b {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    height: 354px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 249;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-8c {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 250;
+  }
+  .person-8d {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 251;
+  }
+  .picture-name-8e {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 252;
+  }
+  .picture-8f {
+    flex-shrink: 0;
+    position: relative;
+    width: 102.823px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/Fsw1iGSjxo.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 253;
+  }
+  .name-90 {
+    flex-shrink: 0;
+    position: relative;
+    width: 140px;
+    height: 49px;
+    font-size: 0px;
+    z-index: 254;
+  }
+  .emily-johnson {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 255;
+  }
+  .ppc-manager {
+    display: block;
+    position: relative;
+    height: 23px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 256;
+  }
+  .social-icon-91 {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/RrUzT2bs2r.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 257;
+  }
+  .line-92 {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/Z079e8RCVw.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 258;
+  }
+  .experience-93 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 92px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 259;
+  }
+  .card-94 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    height: 354px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 260;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-95 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 261;
+  }
+  .person-96 {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 262;
+  }
+  .picture-name-97 {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 263;
+  }
+  .picture-98 {
+    flex-shrink: 0;
+    position: relative;
+    width: 102.823px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/xW51h8j2Ke.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 264;
+  }
+  .name-99 {
+    flex-shrink: 0;
+    position: relative;
+    width: 194.176px;
+    height: 72.177px;
+    font-size: 0px;
+    z-index: 265;
+  }
+  .brian-williams {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 266;
+  }
+  .social-media-specialist {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    width: 194px;
+    height: 46px;
+    margin: 0.18px 0 0 0.18px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 267;
+  }
+  .social-icon-9a {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/pkZidQUzzE.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 268;
+  }
+  .line-9b {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/km0iTNFXd4.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 269;
+  }
+  .experience-9c {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 115px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 270;
+  }
+  .card-9d {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 387px;
+    height: 354px;
+    padding: 40px 35px 40px 35px;
+    background: #ffffff;
+    border: 1px solid #191a23;
+    z-index: 271;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 5px 0 0 #191a23;
+  }
+  .content-9e {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 28px;
+    position: relative;
+    width: 317px;
+    z-index: 272;
+  }
+  .person-9f {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: -67px;
+    position: relative;
+    z-index: 273;
+  }
+  .picture-name-a0 {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    gap: 20px;
+    position: relative;
+    padding: 0 76px 0 0;
+    z-index: 274;
+  }
+  .picture-a1 {
+    flex-shrink: 0;
+    position: relative;
+    width: 102.823px;
+    height: 102.823px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/deRtOAB8r5.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 275;
+  }
+  .name-a2 {
+    flex-shrink: 0;
+    position: relative;
+    width: 194.176px;
+    height: 49.177px;
+    font-size: 0px;
+    z-index: 276;
+  }
+  .sarah-kim {
+    display: block;
+    position: relative;
+    height: 26px;
+    margin: 0 0 0 0;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 277;
+  }
+  .content-creator {
+    display: block;
+    position: relative;
+    height: 23px;
+    margin: 0.18px 0 0 0.18px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 278;
+  }
+  .social-icon-a3 {
+    flex-shrink: 0;
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/kVBvx7cngj.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 279;
+  }
+  .line-a4 {
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/4uofJzQHdn.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 280;
+  }
+  .experience-a5 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 317px;
+    height: 115px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 281;
+  }
+  .button-a6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    position: relative;
+    width: 269px;
+    margin: 40px 0 0 1071px;
+    padding: 20px 35px 20px 35px;
+    background: #191a23;
+    z-index: 282;
+    border-radius: 14px;
+  }
+  .see-all-team {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 117px;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 283;
+  }
+  .heading-subheading-a7 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 100px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 20;
+  }
+  .heading-a8 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 255px;
+    z-index: 21;
+  }
+  .label-a9 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 255px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 22;
+    border-radius: 7px;
+  }
+  .testimonials {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 23;
+  }
+  .testimonials-text {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 473px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 24;
+  }
+  .testimonials-block {
+    position: relative;
+    width: 1240px;
+    height: 625px;
+    margin: 80px 0 0 100px;
+    background: #191a23;
+    z-index: 284;
+    overflow: hidden;
+    border-radius: 45px;
+  }
+  .testimonials-aa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 124px;
+    position: relative;
+    width: 1918px;
+    margin: 84px 0 0 -346px;
+    z-index: 285;
+  }
+  .cards {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 1918px;
+    z-index: 286;
+  }
+  .card-ab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 606px;
+    z-index: 287;
+  }
+  .bubble {
+    flex-shrink: 0;
+    position: relative;
+    width: 606px;
+    height: 266px;
+    font-size: 0px;
+    z-index: 288;
+  }
+  .testimonial-text {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    width: 502px;
+    height: 138px;
+    margin: 48px 0 0 52px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 290;
+  }
+  .bubble-ac {
+    position: absolute;
+    width: 606px;
+    height: 266px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/ayjo5DGNog.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 289;
+  }
+  .john-smith-ad {
+    flex-shrink: 0;
+    position: relative;
+    width: 526px;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-overflow: initial;
+    white-space: nowrap;
+    z-index: 291;
+  }
+  .john-smith-ae {
+    position: relative;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+  }
+  .marketing-director {
+    position: relative;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+  }
+  .card-af {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 606px;
+    z-index: 292;
+  }
+  .bubble-b0 {
+    flex-shrink: 0;
+    position: relative;
+    width: 606px;
+    height: 266px;
+    font-size: 0px;
+    z-index: 293;
+  }
+  .testimonial-text-b1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    width: 502px;
+    height: 138px;
+    margin: 48px 0 0 52px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 295;
+  }
+  .bubble-b2 {
+    position: absolute;
+    width: 606px;
+    height: 266px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/xfwXaRb1Mu.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 294;
+  }
+  .john-smith-b3 {
+    flex-shrink: 0;
+    position: relative;
+    width: 526px;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-overflow: initial;
+    white-space: nowrap;
+    z-index: 296;
+  }
+  .john-smith-b4 {
+    position: relative;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+  }
+  .marketing-director-b5 {
+    position: relative;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+  }
+  .card-b6 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 606px;
+    z-index: 297;
+  }
+  .bubble-b7 {
+    flex-shrink: 0;
+    position: relative;
+    width: 606px;
+    height: 266px;
+    font-size: 0px;
+    z-index: 298;
+  }
+  .testimonial-text-b8 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    width: 502px;
+    height: 138px;
+    margin: 48px 0 0 52px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 300;
+  }
+  .bubble-b9 {
+    position: absolute;
+    width: 606px;
+    height: 266px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/idV3EAeYzr.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 299;
+  }
+  .john-smith-marketing {
+    flex-shrink: 0;
+    position: relative;
+    width: 526px;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-overflow: initial;
+    white-space: nowrap;
+    z-index: 301;
+  }
+  .john-smith-ba {
+    position: relative;
+    color: #b9ff66;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+  }
+  .marketing-director-xyz {
+    position: relative;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+  }
+  .navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 564px;
+    z-index: 302;
+  }
+  .arrow-left {
+    flex-shrink: 0;
+    position: relative;
+    width: 20px;
+    height: 0px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/fe9KxBj5Pr.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 303;
+  }
+  .navigation-stars {
+    flex-shrink: 0;
+    position: relative;
+    width: 146px;
+    height: 14px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/6eOUZarbpU.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 304;
+  }
+  .arrow-right {
+    flex-shrink: 0;
+    position: relative;
+    width: 20px;
+    height: 0px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/dAL9MRRxM4.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 305;
+  }
+  .heading-subheading-bb {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    position: relative;
+    width: 1440px;
+    margin: 140px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 25;
+  }
+  .heading-bc {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 229px;
+    z-index: 26;
+  }
+  .label-bd {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 229px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 27;
+    border-radius: 7px;
+  }
+  .contact-us-be {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 51px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 51px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 28;
+  }
+  .connect-digital-marketing {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 323px;
+    height: 46px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    z-index: 29;
+  }
+  .contact-block {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: -367px;
+    position: relative;
+    width: 1440px;
+    margin: 80px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 306;
+  }
+  .block-illustration {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 1240px;
+    padding: 60px 100px 80px 100px;
+    background: #f3f3f3;
+    z-index: 307;
+    border-radius: 45px;
+  }
+  .form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 556px;
+    z-index: 308;
+  }
+  .radio-buttons {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 35px;
+    position: relative;
+    width: 276px;
+    z-index: 309;
+  }
+  .say-hi {
+    flex-shrink: 0;
+    position: relative;
+    width: 96px;
+    height: 28px;
+    z-index: 310;
+  }
+  .radiobutton {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/h219sj8Ye3.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 312;
+  }
+  .say-hi-bf {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: absolute;
+    height: 23px;
+    top: 2px;
+    left: 42px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 311;
+  }
+  .get-a-quote {
+    flex-shrink: 0;
+    position: relative;
+    width: 145px;
+    height: 28px;
+    z-index: 313;
+    border-radius: 29px;
+  }
+  .radiobutton-c0 {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    border: 1px solid #000000;
+    z-index: 314;
+    border-radius: 29px;
+    box-sizing: content-box;
+  }
+  .get-a-quote-c1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: absolute;
+    height: 23px;
+    top: 2px;
+    left: 42px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 315;
+  }
+  .fields {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 25px;
+    position: relative;
+    width: 556px;
+    z-index: 316;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 5px;
+    position: relative;
+    width: 556px;
+    z-index: 317;
+  }
+  .name-c2 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 318;
+  }
+  .input {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 556px;
+    padding: 18px 30px 18px 30px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    z-index: 319;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .name-c3 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #898989;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 320;
+  }
+  .field-c4 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 5px;
+    position: relative;
+    width: 556px;
+    z-index: 321;
+  }
+  .email {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 322;
+  }
+  .input-c5 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 556px;
+    padding: 18px 30px 18px 30px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    z-index: 323;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .email-c6 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #898989;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 324;
+  }
+  .field-c7 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 5px;
+    position: relative;
+    width: 556px;
+    height: 223px;
+    z-index: 325;
+  }
+  .message {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 326;
+  }
+  .input-c8 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 556px;
+    height: 190px;
+    padding: 18px 30px 18px 30px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    z-index: 327;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .message-c9 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #898989;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 328;
+  }
+  .button-ca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 556px;
+    padding: 20px 35px 20px 35px;
+    background: #191a23;
+    z-index: 329;
+    border-radius: 14px;
+  }
+  .send-message {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 141px;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 330;
+  }
+  .illustration-cb {
+    flex-shrink: 0;
+    position: relative;
+    width: 691.57px;
+    height: 648px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/81rYOX9oTy.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 331;
+  }
+  .footer-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 10px;
+    position: relative;
+    width: 1441px;
+    margin: 140px 0 0 0;
+    padding: 0 100px 0 100px;
+    z-index: 332;
+  }
+  .footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 50px;
+    position: relative;
+    width: 1241px;
+    padding: 55px 60px 50px 60px;
+    background: #191a23;
+    z-index: 333;
+    border-radius: 45px 45px 0 0;
+  }
+  .navigation-contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 66px;
+    position: relative;
+    width: 1121px;
+    z-index: 334;
+  }
+  .elements {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 155px;
+    position: relative;
+    width: 1121px;
+    z-index: 335;
+  }
+  .logo-cc {
+    flex-shrink: 0;
+    position: relative;
+    width: 180px;
+    height: 29px;
+    z-index: 336;
+  }
+  .icon-cd {
+    position: absolute;
+    width: 16.4%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/YK06s4MLMy.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 337;
+    overflow: hidden;
+  }
+  .positivus-ce {
+    position: absolute;
+    width: 77.72%;
+    height: 79.33%;
+    top: 8.33%;
+    left: 22.28%;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/Z2fy8ThaPT.png)
+      no-repeat center;
+    background-size: 100% 100%;
+    z-index: 338;
+  }
+  .navigation-cf {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 501px;
+    z-index: 339;
+  }
+  .about-us-d0 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 340;
+  }
+  .services-d1 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 341;
+  }
+  .use-cases-d2 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 342;
+  }
+  .pricing-d3 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 343;
+  }
+  .blog-d4 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 344;
+  }
+  .social-icons {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 130px;
+    z-index: 345;
+  }
+  .social-icon-d5 {
+    flex-shrink: 0;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/GSTjPOUqjG.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 346;
+  }
+  .social-icon-d6 {
+    flex-shrink: 0;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/LCOXSwMGoD.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 347;
+  }
+  .social-icon-d7 {
+    flex-shrink: 0;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/im7TFw8ke2.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 348;
+  }
+  .frame-d8 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 154px;
+    position: relative;
+    width: 1120px;
+    z-index: 349;
+  }
+  .contact-us-d9 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 27px;
+    position: relative;
+    width: 332px;
+    z-index: 350;
+  }
+  .heading-da {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    width: 126px;
+    z-index: 351;
+  }
+  .label-db {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 126px;
+    padding: 0 7px 0 7px;
+    background: #b9ff66;
+    z-index: 352;
+    border-radius: 7px;
+  }
+  .contact-us-dc {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 26px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.52px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 353;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 332px;
+    z-index: 354;
+  }
+  .email-info-positivus {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 355;
+  }
+  .phone {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 356;
+  }
+  .address {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    position: relative;
+    width: 332px;
+    height: 46px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    text-overflow: initial;
+    z-index: 357;
+    overflow: hidden;
+  }
+  .subscription-block {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    width: 634px;
+    padding: 58px 40px 58px 40px;
+    background: #292a32;
+    z-index: 358;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .field-dd {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 285px;
+    padding: 22px 35px 22px 35px;
+    border: 1px solid #ffffff;
+    z-index: 359;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .email-de {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 23px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.968px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 360;
+  }
+  .subscribe-news {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    position: relative;
+    width: 249px;
+    padding: 20px 35px 20px 35px;
+    background: #b9ff66;
+    z-index: 361;
+    border-radius: 14px;
+  }
+  .line-text {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    width: 179px;
+    height: 28px;
+    color: #000000;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 362;
+  }
+  .line-df {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 50px;
+    position: relative;
+    width: 1120px;
+    z-index: 363;
+  }
+  .text {
+    flex-shrink: 0;
+    position: relative;
+    width: 1120px;
+    height: 1px;
+    background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-05-06/kcosURakJT.png)
+      no-repeat center;
+    background-size: cover;
+    z-index: 364;
+  }
+  .copyright {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 40px;
+    position: relative;
+    width: 485px;
+    z-index: 365;
+  }
+  .privacy-policy {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 366;
+  }
+  .text-6f {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 28px;
+    color: #ffffff;
+    font-family: Space Grotesk, var(--default-font-family);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 367;
+  }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bouncy Bubble Button</title>
+  <style>
+    body {
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0f4ff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .bubble-button {
+      background: #7b61ff;
+      color: white;
+      border: none;
+      padding: 1em 2em;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(123, 97, 255, 0.3);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .bubble-button:hover {
+      animation: bounce 0.4s ease infinite alternate;
+    }
+
+    @keyframes bounce {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(-8px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="bubble-button">Click Me</button>
+</body>
+</html>
